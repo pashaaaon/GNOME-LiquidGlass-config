@@ -6,7 +6,7 @@ Inspired by Apple’s Liquid Glass design. This repository is an independent pro
 
 ## How to use
 
-Extract `GNOME.zip`. Open a terminal in the extracted folder and run `./install.sh` to install the configuration. After the script finishes, log out and back in to apply the changes.
+Open a terminal in the `GNOME` folder and run `./install.sh` to install the configuration. After the script finishes, log out and back in to apply the changes.
 
 The `save.sh` script replaces the saved configuration with your current GNOME settings. Run `./save.sh` if you want to save your own changes.
 

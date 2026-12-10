@@ -1,6 +1,3 @@
-sudo apt update
-sudo apt install gnome-shell-extension-manager
-
 rsync -avh --delete extensions/ ~/.local/share/gnome-shell/extensions/
 dconf load /org/gnome/ < gnome-settings.ini
 

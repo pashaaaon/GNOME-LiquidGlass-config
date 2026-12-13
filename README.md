@@ -1,6 +1,6 @@
 # GNOME Liquid Glass Config
 
-My personal GNOME configuration for Debian, including the extensions I use.
+My personal GNOME 48 configuration for Debian, including the extensions I use.
 
 Inspired by Apple’s Liquid Glass design. This repository is an independent project and is not affiliated with or endorsed by Apple.
 

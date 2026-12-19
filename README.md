@@ -1,3 +1,5 @@
+![example.png](example.png)
+
 # GNOME Liquid Glass Config
 
 My personal GNOME 48 configuration for Debian, including the extensions I use.
